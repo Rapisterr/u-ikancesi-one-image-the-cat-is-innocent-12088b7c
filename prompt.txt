@@ -1,0 +1,10 @@
+Build entry 1 for make.fun bounty "One Image: The Cat Is Innocent".
+One single-frame picture, 1024x1024 PNG written by a stdlib-only program.
+A cat acts perfectly innocent beside unmistakable evidence of harmless mischief.
+One visual clue must carry the whole joke and read at thumbnail size.
+Concept: a prim, serene cat with a tilted halo swears innocence with one raised paw.
+That raised paw is coated in dripping bright red paint.
+A bold trail of red pawprints leads from a tipped-over paint can straight to the cat.
+Huge high-contrast flat shapes, minimal clutter, no caption.
+GitHub-backed entry: public repo, About, makefun topic, README badges and bounty link.
+Do not submit; the monitor bundles and submits.
